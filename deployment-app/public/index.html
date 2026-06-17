@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deployment App - Менеджер контента</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📦 Менеджер контента</h1>
+            <p>Введите ключевое слово для поиска контента</p>
+        </header>
+
+        <section class="search-section">
+            <div class="input-group">
+                <input type="text" id="keywordInput" placeholder="javascript, nodejs, react, vue, angular" list="keywordList">
+                <datalist id="keywordList"></datalist>
+                <button id="searchBtn">🔍 Найти</button>
+            </div>
+            <div id="loadingIndicator" class="loading hidden">⏳ Загрузка...</div>
+            <div id="errorMessage" class="error hidden"></div>
+        </section>
+
+        <section class="urls-section" id="urlsSection">
+            <h2>📋 Доступные источники</h2>
+            <div id="urlsList" class="urls-list"></div>
+        </section>
+
+        <section class="download-section">
+            <h2>📥 Прогресс загрузки</h2>
+            <div id="progressBar" class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <div id="progressText" class="progress-text"></div>
+        </section>
+
+        <section class="content-section">
+            <h2>💾 Загруженный контент</h2>
+            <div id="savedContentList" class="saved-list"></div>
+            <div id="selectedContent" class="selected-content"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
